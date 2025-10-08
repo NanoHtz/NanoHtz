@@ -197,10 +197,10 @@
 
 <p align="center">
   <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api?username=NanoHtz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170" alt="GitHub stats" />
+    <img src="https://github-readme-stats.vercel.app/api?username=NanoHtz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&v=20250902-2" height="170" alt="GitHub stats" />
   </a>
   <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NanoHtz&layout=donut&theme=tokyonight&hide_border=true" height="170" alt="Top languages (donut)" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NanoHtz&layout=donut&theme=tokyonight&hide_border=true&v=20250902-2" height="170" alt="Top languages (donut)" />
   </a>
 </p>
 
