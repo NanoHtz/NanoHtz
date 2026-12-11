@@ -60,8 +60,8 @@
       <sub><b>LaTeX</b></sub>
     </td>
     <td align="center" width="90">
-      <img src="https://cdn.simpleicons.org/overleaf/7aa2f7" height="32" alt="Overleaf" title="Overleaf" /><br/>
-      <sub><b>Overleaf</b></sub>
+      <img src="https://cdn.simpleicons.org/docker/7aa2f7" height="32" alt="Docker" title="Docker" /><br/>
+      <sub><b>Docker</b></sub>
     </td>
   </tr>
 </table>
@@ -82,114 +82,97 @@
   </a>
 </p>
 
-👋 Hi, I'm Fernando, a Physics–Mathematics dual-degree student at **UNED** and a cadet at **42 Madrid**
+👋 Hi, I'm Fernando, a Physics–Mathematics dual-degree student at **UNED** and a cadet at **42 Madrid**.
 
-- 🎓 Physics–Mathematics dual-degree student at **UNED** (ongoing).
-- 🔬 I’m currently refining **Cub3d** and optimizing **philosophers**.
-- 📊🐍 Python for data: completing **Data Analysis with Python** using **NumPy/SciPy/Matplotlib/SymPy** at **Helsinky University**.
+- 🐳 Currently diving into **DevOps & Kubernetes** at 42 (Docker, K3s, Vagrant).
+- 🧠 Exploring **Machine Learning & AI** with **Python** and **PyTorch**.
+- 📊 **Data Analysis with Python** (NumPy / SciPy / Matplotlib / SymPy) from the **University of Helsinki**.
 
-
-<!-- ===== Repositories (header + divider) ===== -->
+<!-- ===== Repositories ===== -->
 <h2 align="left">
   <img src="https://cdn.simpleicons.org/github/70a5fd" height="22" alt="GitHub">
-  &nbsp;Repositories&nbsp;
-  <img src="https://cdn.simpleicons.org/github/70a5fd" height="22" alt="GitHub">
+  &nbsp;Repositories
 </h2>
 
-
-<!-- fila superior (2x2) -->
 <p align="center">
-  <!-- Arriba izquierda: Data Analysis -->
-<a href="https://github.com/NanoHtz/Data_Analysis_with_Python_2024-2025-MOOC.fi">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=Data_Analysis_with_Python_2024-2025-MOOC.fi&theme=tokyonight&border_radius=10&hide_border=false&description_lines_count=2&bg_color=30,1a1b27,15161e&title_color=ff9bb0&text_color=c0caf5&icon_color=ff9bb0&cache_seconds=21600&v=20250902-2" alt="Data Analysis with Python (MOOC.fi)" />
-</a>
-  <!-- Arriba derecha: fdf -->
-  <a href="https://github.com/NanoHtz/fdf">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=fdf&theme=tokyonight&border_radius=10&description_lines_count=2&v=20250902-48" alt="fdf repository card" title="fdf" />
+  <a href="https://github.com/NanoHtz/Cub3d">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=Cub3d&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="Cub3d repository card" title="Cub3d" />
+  </a>
+  <a href="https://github.com/NanoHtz/ft_irc">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=ft_irc&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="ft_irc repository card" title="ft_irc" />
   </a>
 </p>
 
-<!-- fila inferior -->
 <p align="center">
-  <!-- Abajo izquierda: push_swap -->
-  <a href="https://github.com/NanoHtz/push_swap">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=push_swap&theme=tokyonight&border_radius=10&description_lines_count=2&v=20250902-2" alt="push_swap repository card" title="push_swap" />
+  <a href="https://github.com/NanoHtz/MiniShell">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=MiniShell&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="MiniShell repository card" title="MiniShell" />
   </a>
-  <!-- Abajo derecha: minishell -->
-  <a href="https://github.com/NanoHtz/minishell">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=minishell&theme=tokyonight&border_radius=10&description_lines_count=2&v=20250902-1" alt="minishell repository card" title="minishell" />
+  <a href="https://github.com/NanoHtz/Inception">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=Inception&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="Inception repository card" title="Inception" />
   </a>
 </p>
 
-<!-- =========  SHOW MORE  ========= -->
 <div align="center">
-
 <details>
   <summary><big><b>Show more</b></big></summary>
 
-  <!-- Fila 1 -->
-  <p align="center">
-    <a href="https://github.com/NanoHtz/pipex">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=pipex&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600&v=20250902-1" />
+<p align="center">
+    <a href="https://github.com/NanoHtz/Cpp00-04">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=Cpp00-04&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="Cpp00-04 repository card" title="Cpp00-04" />
     </a>
-    <a href="https://github.com/NanoHtz/libft">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=libft&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600&v=20250902-1" />
+    <a href="https://github.com/NanoHtz/cpp05-09">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=cpp05-09&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="cpp05-09 repository card" title="cpp05-09" />
     </a>
-  </p>
+</p>
 
-  <!-- Fila 2 -->
-  <p align="center">
-    <a href="https://github.com/NanoHtz/get_next_line">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=get_next_line&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600&v=20250902-1" />
+<p align="center">
+    <a href="https://github.com/NanoHtz/Philosophers">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=Philosophers&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="Philosophers repository card" title="Philosophers" />
     </a>
-    <a href="https://github.com/NanoHtz/ft_printf">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=ft_printf&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600&v=20250902-1" />
+    <a href="https://github.com/NanoHtz/University-of-Helsinki---Data-analysis-with-Python">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=University-of-Helsinki---Data-analysis-with-Python&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="University-of-Helsinki---Data-analysis-with-Python repository card" title="University-of-Helsinki---Data-analysis-with-Python" />
     </a>
-  </p>
+</p>
 
-  <!-- Fila 3 -->
-  <p align="center">
-    <a href="https://github.com/NanoHtz/philosofers">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=philosofers&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" />
+<p align="center">
+    <a href="https://github.com/NanoHtz/Push_swap">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=Push_swap&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="Push_swap repository card" title="Push_swap" />
     </a>
-    <a href="https://github.com/NanoHtz/NanoHtz">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=NanoHtz&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" />
+    <a href="https://github.com/NanoHtz/Pipex">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=Pipex&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="Pipex repository card" title="Pipex" />
     </a>
-  </p>
+</p>
 
-  <!-- ======= PLANTILLA (comentada) =======
+<p align="center">
+    <a href="https://github.com/NanoHtz/Fdf">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=Fdf&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="Fdf repository card" title="Fdf" />
+    </a>
+    <a href="https://github.com/NanoHtz/Libft">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=Libft&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="Libft repository card" title="Libft" />
+    </a>
+</p>
+
+<p align="center">
+    <a href="https://github.com/NanoHtz/Get_next_line">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=Get_next_line&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="Get_next_line repository card" title="Get_next_line" />
+    </a>
+    <a href="https://github.com/NanoHtz/Ft_printf">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=Ft_printf&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="Ft_printf repository card" title="Ft_printf" />
+    </a>
+</p>
+
+  <!-- Template: keep 2 cards per row
   <p align="center">
     <a href="https://github.com/NanoHtz/REPO_NAME">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=REPO_NAME&theme=tokyonight&border_radius=10&description_lines_count=2" />
-    </a>
-    <a href="https://github.com/NanoHtz/OTRO_REPO">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=OTRO_REPO&theme=tokyonight&border_radius=10&description_lines_count=2" />
-    </a>
-  </p>
-  ======================================= -->
-
-</details>
-
-</div>
-
-  <!-- Plantilla para añadir más (mantén 2 por fila) -->
-  <!--
-  <p align="center">
-    <a href="https://github.com/NanoHtz/REPO_NAME">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=REPO_NAME&theme=tokyonight&border_radius=10&description_lines_count=2" alt="REPO_NAME repository card" title="REPO_NAME" />
-    </a>
-    <a href="https://github.com/NanoHtz/OTRO_REPO">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=OTRO_REPO&theme=tokyonight&border_radius=10&description_lines_count=2" alt="OTRO_REPO repository card" title="OTRO_REPO" />
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=REPO_NAME&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="REPO_NAME repository card" title="REPO_NAME" />
     </a>
   </p>
   -->
 
-
-  </details>
+</details>
 </div>
 
-<!-- ===== Stats & Languages (header) ===== -->
-<!-- ===== Stats & Languages (header + divider) ===== -->
+<!-- ===== Stats & Languages ===== -->
 <h2 align="left">
   📊&nbsp;Stats&nbsp;&amp;&nbsp;Languages
 </h2>
@@ -203,6 +186,3 @@
     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NanoHtz&layout=donut&theme=tokyonight&hide_border=true&v=20250902-2" height="170" alt="Top languages (donut)" />
   </a>
 </p>
-
-
-
