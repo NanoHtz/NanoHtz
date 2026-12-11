@@ -82,107 +82,61 @@
   </a>
 </p>
 
-👋 Hi, I'm Fernando, a Physics–Mathematics dual-degree student at **UNED** and a cadet at **42 Madrid**.
+👋 Hi, I'm **Fernando**: physicist-mathematician in the making at **UNED** and cadet at **42 Madrid**.
+I go from bare-metal **C** to containers and neural networks, and I love understanding how things work all the way down.
 
-- 🐳 Currently diving into **DevOps & Kubernetes** at 42 (Docker, K3s, Vagrant).
-- 🧠 Exploring **Machine Learning & AI** with **Python** and **PyTorch**.
-- 📊 **Data Analysis with Python** (NumPy / SciPy / Matplotlib / SymPy) from the **University of Helsinki**.
+- 🐳 **DevOps mode: ON.** Containerising everything at 42: hand-built Docker images, Compose stacks and now Kubernetes clusters with **K3s** and **Vagrant**.
+- 🧠 **Teaching machines to learn.** Building and training models in **Python** and **PyTorch**, where my maths background really pays off.
+- 📊 **Making data talk.** University of Helsinki's *Data Analysis with Python*: turning raw data into insight with **NumPy, pandas, SciPy, Matplotlib and SymPy**.
 
 <!-- ===== Repositories ===== -->
 <h2 align="left">
   <img src="https://cdn.simpleicons.org/github/70a5fd" height="22" alt="GitHub">
-  &nbsp;Repositories
+  &nbsp;Featured Projects
 </h2>
 
 <p align="center">
-  <a href="https://github.com/NanoHtz/Cub3d">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=Cub3d&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="Cub3d repository card" title="Cub3d" />
-  </a>
-  <a href="https://github.com/NanoHtz/ft_irc">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=ft_irc&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="ft_irc repository card" title="ft_irc" />
-  </a>
+  <a href="https://github.com/NanoHtz/Cub3d"><img src="assets/cards/cub3d.svg" width="49%" alt="Cub3d" /></a>
+  <a href="https://github.com/NanoHtz/ft_irc"><img src="assets/cards/ft_irc.svg" width="49%" alt="ft_irc" /></a>
 </p>
-
 <p align="center">
-  <a href="https://github.com/NanoHtz/MiniShell">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=MiniShell&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="MiniShell repository card" title="MiniShell" />
-  </a>
-  <a href="https://github.com/NanoHtz/Inception">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=Inception&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="Inception repository card" title="Inception" />
-  </a>
+  <a href="https://github.com/NanoHtz/MiniShell"><img src="assets/cards/minishell.svg" width="49%" alt="MiniShell" /></a>
+  <a href="https://github.com/NanoHtz/Inception"><img src="assets/cards/inception.svg" width="49%" alt="Inception" /></a>
 </p>
 
-<div align="center">
 <details>
-  <summary><big><b>Show more</b></big></summary>
+  <summary><b>Show more projects</b></summary>
+  <br/>
 
 <p align="center">
-    <a href="https://github.com/NanoHtz/Cpp00-04">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=Cpp00-04&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="Cpp00-04 repository card" title="Cpp00-04" />
-    </a>
-    <a href="https://github.com/NanoHtz/cpp05-09">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=cpp05-09&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="cpp05-09 repository card" title="cpp05-09" />
-    </a>
+  <a href="https://github.com/NanoHtz/Cpp00-04"><img src="assets/cards/cpp00-04.svg" width="49%" alt="Cpp00-04" /></a>
+  <a href="https://github.com/NanoHtz/cpp05-09"><img src="assets/cards/cpp05-09.svg" width="49%" alt="cpp05-09" /></a>
 </p>
-
 <p align="center">
-    <a href="https://github.com/NanoHtz/Philosophers">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=Philosophers&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="Philosophers repository card" title="Philosophers" />
-    </a>
-    <a href="https://github.com/NanoHtz/University-of-Helsinki---Data-analysis-with-Python">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=University-of-Helsinki---Data-analysis-with-Python&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="University-of-Helsinki---Data-analysis-with-Python repository card" title="University-of-Helsinki---Data-analysis-with-Python" />
-    </a>
+  <a href="https://github.com/NanoHtz/Philosophers"><img src="assets/cards/philosophers.svg" width="49%" alt="Philosophers" /></a>
+  <a href="https://github.com/NanoHtz/University-of-Helsinki---Data-analysis-with-Python"><img src="assets/cards/data-analysis.svg" width="49%" alt="University-of-Helsinki---Data-analysis-with-Python" /></a>
 </p>
-
 <p align="center">
-    <a href="https://github.com/NanoHtz/Push_swap">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=Push_swap&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="Push_swap repository card" title="Push_swap" />
-    </a>
-    <a href="https://github.com/NanoHtz/Pipex">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=Pipex&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="Pipex repository card" title="Pipex" />
-    </a>
+  <a href="https://github.com/NanoHtz/Push_swap"><img src="assets/cards/push_swap.svg" width="49%" alt="Push_swap" /></a>
+  <a href="https://github.com/NanoHtz/Pipex"><img src="assets/cards/pipex.svg" width="49%" alt="Pipex" /></a>
 </p>
-
 <p align="center">
-    <a href="https://github.com/NanoHtz/Fdf">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=Fdf&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="Fdf repository card" title="Fdf" />
-    </a>
-    <a href="https://github.com/NanoHtz/Libft">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=Libft&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="Libft repository card" title="Libft" />
-    </a>
+  <a href="https://github.com/NanoHtz/Fdf"><img src="assets/cards/fdf.svg" width="49%" alt="Fdf" /></a>
+  <a href="https://github.com/NanoHtz/Libft"><img src="assets/cards/libft.svg" width="49%" alt="Libft" /></a>
 </p>
-
 <p align="center">
-    <a href="https://github.com/NanoHtz/Get_next_line">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=Get_next_line&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="Get_next_line repository card" title="Get_next_line" />
-    </a>
-    <a href="https://github.com/NanoHtz/Ft_printf">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=Ft_printf&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="Ft_printf repository card" title="Ft_printf" />
-    </a>
+  <a href="https://github.com/NanoHtz/Get_next_line"><img src="assets/cards/get_next_line.svg" width="49%" alt="Get_next_line" /></a>
+  <a href="https://github.com/NanoHtz/Ft_printf"><img src="assets/cards/ft_printf.svg" width="49%" alt="Ft_printf" /></a>
 </p>
-
-  <!-- Template: keep 2 cards per row
-  <p align="center">
-    <a href="https://github.com/NanoHtz/REPO_NAME">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=NanoHtz&repo=REPO_NAME&theme=tokyonight&border_radius=10&description_lines_count=2&cache_seconds=21600" alt="REPO_NAME repository card" title="REPO_NAME" />
-    </a>
-  </p>
-  -->
 
 </details>
-</div>
 
-<!-- ===== Stats & Languages ===== -->
+<!-- ===== Highlights & Languages ===== -->
 <h2 align="left">
-  📊&nbsp;Stats&nbsp;&amp;&nbsp;Languages
+  📊&nbsp;Highlights&nbsp;&amp;&nbsp;Languages
 </h2>
 
-
 <p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api?username=NanoHtz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&v=20250902-2" height="170" alt="GitHub stats" />
-  </a>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NanoHtz&layout=donut&theme=tokyonight&hide_border=true&v=20250902-2" height="170" alt="Top languages (donut)" />
-  </a>
+  <img src="assets/cards/highlights.svg" width="49%" alt="Highlights: 30K+ lines of code, 14 public projects, 10 C++ modules, Physics + Maths dual degree" />
+  <img src="assets/cards/languages.svg" width="49%" alt="Most used languages: C 64.6%, C++ 25%, Python 8.9%, Docker and Shell 1.5%" />
 </p>
