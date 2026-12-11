@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="200" viewBox="0 0 420 200" role="img" aria-label="Most used languages">
+<title>Most used languages</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1a1b27"/><stop offset="100%" stop-color="#15161e"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="419" height="199" rx="10" fill="url(#bg)" stroke="#2f334d"/>
+<text x="24" y="38" fill="#ff9bb0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600">Most Used Languages</text>
+<clipPath id="bar"><rect x="24" y="56" width="372" height="10" rx="5"/></clipPath><g clip-path="url(#bar)">
+<rect x="24.0" y="56" width="240.8" height="10" fill="#70a5fd"/>
+<rect x="264.3" y="56" width="93.5" height="10" fill="#f7768e"/>
+<rect x="357.3" y="56" width="33.6" height="10" fill="#bb9af7"/>
+<rect x="390.4" y="56" width="6.1" height="10" fill="#2ac3de"/>
+</g>
+<circle cx="30" cy="93" r="6" fill="#70a5fd"/>
+<text x="44" y="98" fill="#c0caf5" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14">C</text>
+<text x="44" y="114" fill="#7f87b2" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12">64.6%</text>
+<circle cx="220" cy="93" r="6" fill="#f7768e"/>
+<text x="234" y="98" fill="#c0caf5" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14">C++</text>
+<text x="234" y="114" fill="#7f87b2" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12">25.0%</text>
+<circle cx="30" cy="127" r="6" fill="#bb9af7"/>
+<text x="44" y="132" fill="#c0caf5" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14">Python &amp; Jupyter</text>
+<text x="44" y="148" fill="#7f87b2" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12">8.9%</text>
+<circle cx="220" cy="127" r="6" fill="#2ac3de"/>
+<text x="234" y="132" fill="#c0caf5" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14">Docker &amp; Shell</text>
+<text x="234" y="148" fill="#7f87b2" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12">1.5%</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="145" viewBox="0 0 400 145" role="img" aria-label="Get_next_line">
+<title>Get_next_line</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1a1b27"/><stop offset="100%" stop-color="#15161e"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="399" height="144" rx="10" fill="url(#bg)" stroke="#2f334d"/>
+<g transform="translate(22,24)" fill="#7aa2f7"><path d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1V9h-8c-.356 0-.694.074-1 .208V2.5a1 1 0 011-1h8zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/></g>
+<text x="46" y="37" fill="#ff9bb0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600">Get_next_line</text>
+<text x="22" y="64" fill="#c0caf5" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Reads a file descriptor line by line with a</text>
+<text x="22" y="81" fill="#c0caf5" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5">configurable buffer and a static stash.</text>
+<circle cx="28" cy="125" r="6" fill="#70a5fd"/>
+<text x="40" y="129" fill="#7f87b2" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12">C</text>
+</svg>
